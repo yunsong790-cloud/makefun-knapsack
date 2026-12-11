@@ -1,5 +1,7 @@
 import sys,glob,os
 
+# built by the agent, then revised after reading it back
+
 def rd():
     fs=glob.glob('/input/*')
     return open(fs[0],encoding='utf-8').read() if fs else sys.stdin.read()
